@@ -1,0 +1,21 @@
+Chega de cabo USB: agora meus ESP32 recebem firmware novo pelo Wi-Fi. 📡
+
+Montei um atualizador OTA (Over-The-Air) com menu numa tela OLED, que vai ser a base de todos os próximos projetos da série ESP32.
+
+O que tem no projeto:
+• ArduinoOTA com hostname e senha: na IDE, a placa aparece como porta de rede
+• Menu na OLED com 3 botões: Info (IP, sinal Wi-Fi, versão, memória livre, uptime), Modo OTA e Reiniciar com confirmação
+• Janela OTA de 5 minutos com contagem regressiva: fora dela, a placa não aceita upload
+• Barra de progresso na tela durante o upload
+• Opcional: baixar o firmware direto de uma URL (GitHub Releases) com HTTPUpdate
+• Lógica separada do hardware, com 55 testes automatizados (Unity)
+• CI no GitHub Actions: roda os testes e compila o firmware para ESP32 a cada push
+• Esquemático no LTspice e documentação no GitHub
+
+O que mais me chamou atenção: o OTA grava o firmware novo no slot de memória que NÃO está rodando e só troca depois de validar. Por isso o esquema de partição precisa de dois slots (app0/app1). O famoso "Huge APP" simplesmente não tem OTA.
+
+Código e esquemático no GitHub: https://github.com/Grolla05/ESP32-OTA-OLED-Menu
+
+[adicionar foto/vídeo da montagem]
+
+#ESP32 #Arduino #IoT #OTA #Embedded #FirmwareUpdate #EngenhariaDeControleEAutomação #Maker #Portfólio
