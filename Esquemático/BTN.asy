@@ -7,7 +7,7 @@ CIRCLE Normal 44 -4 52 4
 LINE Normal 8 -14 56 -14
 LINE Normal 32 -14 32 -32
 WINDOW 0 32 28 Center 2
-WINDOW 3 32 56 Center 2
+WINDOW 3 0 0 Invisible 2
 SYMATTR Prefix X
 SYMATTR Value BTN
 SYMATTR Description Botao (normalmente aberto)
